@@ -1,0 +1,12 @@
+{
+  "name": "Tlearn -V1.0",
+  "short_name": "Tlearn -V1.0",
+  "id": "com.example.gamename",
+  "description": "",
+  "orientation": "any",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "black",
+  "categories": ["games", "entertainment"],
+  "icons": []
+}
